@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Superhero",
+    "artist": "Unknown Brain, Chris Linton",
+    "file": "songs/Superhero.mp3"
+  },
+  {
+    "name": "C U Again",
+      "artist": "Futuristik - (feat. Mikk mae) ",
+    "file": "songs/C-U-Again.mp3"
+  },
+  {
+    "name": "Invincible",
+      "artist": "DEAF KEV",
+    "file": "songs/Invincible.mp3"
+  },
+  {
+    "name": "My Heart",
+      "artist": "Different Heaven, EH!DE",
+    "file": "songs/My-Heart.mp3"
+  },
+  {
+    "name": "There For You",
+      "artist": "Rameses B",
+    "file": "songs/There-For-You.mp3"
+  },
+  {
+    "name": "Why We Lose",
+      "artist": "Cartoon, Coleman Trapp, Jéja",
+    "file": "songs/Why-We-Lose.mp3"
+  },
+  {
+    "name": "Tonight Again",
+      "artist": "Rod Kim (feat. Mostly Moss)",
+    "file": "songs/Tonight-Again.mp3"
+  }
+]

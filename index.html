@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Mogra&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        
+        <nav>
+            <div class="logo">
+                <img src="images/logo.png" alt="">
+            </div>
+
+            <ul>
+                <li>HOME</li>
+                <li>ABOUT</li>
+                <li>CATEGORYS</li>
+            </ul>
+        </nav>
+
+        <div class="main">
+            <i id="playList" onclick="playListBar(event)" class="ri-arrow-right-wide-fill"></i>
+
+            <div class="songsLibrary">
+                <header>PLAYLIST</header>
+
+                <i id="close" onclick="closeBar(event)" class="ri-close-large-line"></i>
+
+                <ul id="songList">
+                </ul>
+            </div>
+
+
+            <div class="musicPlayer">
+                <img id="titleImg" src="images/cover.png"
+                    alt="">
+
+                <div class="song-section">
+                    <h3 id="title"></h3>
+                    <span id="artist"></span>
+                </div>
+
+
+                <div class="seek-bar-section">
+                    <div class="progress-container" id="progressContainer">
+                        <div class="progress" id="progress"></div>
+                        <div class="dot" id="dot"></div>
+                    </div>
+
+                    <div class="timer">
+                        <span id="currentTime">00:00</span>
+                        <span id="totalTime">00:00</span>
+                    </div>
+
+                </div>
+                <div class="icons">
+                    <i id="previous" class="ri-skip-left-fill"></i>
+                    <i id="play" class="ri-play-fill"></i>
+                    <i id="next" class="ri-skip-right-fill"></i>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

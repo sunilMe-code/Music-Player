@@ -1,0 +1,346 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    -webkit-user-select: none;
+    /* Safari */
+    -ms-user-select: none;
+    /* Internet Explorer/Edge */
+    user-select: none;
+    /* Standard syntax (Chrome, Firefox, Opera) */
+}
+
+
+.container {
+    height: 100vh;
+    background: #050810;
+
+}
+
+nav {
+    height: 60px;
+    padding: 12px 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav .logo img {
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+}
+
+nav ul {
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li {
+    list-style: none;
+    color: #a20051;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.main {
+    height: calc(100% - 60px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.songsLibrary {
+    height: 100%;
+    width: 40vw;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding: 10px 0px;
+    background: #02060D;
+    overflow: hidden;
+}
+
+
+.songsLibrary header {
+    padding: 20px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    font-family: sans-serif;
+    color: #C64D82;
+}
+
+.songsLibrary ul {
+    height: 90%;
+    padding: 5px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    overflow-y: auto;
+    direction: rtl;
+}
+
+.songsLibrary ul>* {
+    direction: ltr;
+}
+
+
+.songsLibrary ul::-webkit-scrollbar {
+    width: 4px;
+
+}
+
+.songsLibrary ul::-webkit-scrollbar-thumb {
+    background: transparent;
+    border-radius: 10px;
+}
+
+
+.songsLibrary:hover ul::-webkit-scrollbar-thumb {
+    background: #EE5C93;
+}
+
+.songsLibrary li {
+    height: 80px;
+    width: 100%;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+
+.songsLibrary li:hover {
+    background: #0F1017;
+}
+
+.songsLibrary li:hover .song h3 {
+    color: #C64D82;
+}
+
+.songsLibrary li .song {
+    height: 100%;
+    font-family: sans-serif;
+    color: #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.song span {
+    color: #A9A9AA;
+}
+
+
+.songsLibrary li i {
+    position: absolute;
+    right: 8px;
+    font-size: 25px;
+    color: #C64D82;
+}
+
+.songsLibrary li .music-gif {
+    position: absolute;
+    right: -55px;
+    height: 150px;
+    width: 150px;
+    object-fit: contain;
+    display: none;
+}
+
+
+.cover {
+    height: 100%;
+    width: 18%;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.musicPlayer {
+    height: 100%;
+    width: calc(100% - 420px);
+    background: #060810;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    padding: 10px 10px 0px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#titleImg {
+    height: 65%;
+    width: 60%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.song-section {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#title {
+    text-align: center;
+    color: #e5e5e6;
+}
+
+#artist {
+    text-align: center;
+    color: #A9A9AA;
+}
+
+
+.progress-container {
+    height: 2px;
+    width: 45vw;
+    background-color: #262631;
+    position: relative;
+    cursor: pointer;
+}
+
+.progress {
+    height: 100%;
+    width: 0%;
+    background: #FC4B8D;
+    border-radius: 10px;
+    transition: width 0.1s linear;
+}
+
+.dot {
+    position: absolute;
+    top: -4px;
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background: #FC4B8D;
+}
+
+.timer {
+    display: flex;
+    justify-content: space-between;
+    font-family: monospace;
+    font-size: 17px;
+    color: #A9A9AA;
+    margin-top: 5px;
+}
+
+.colon {
+    margin: 0 5px;
+}
+
+.icons {
+    height: 65px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.icons i {
+    font-size: 35px;
+    color: #EEEDEF;
+    cursor: pointer;
+}
+
+
+.icons i:nth-child(2) {
+    padding: 12px 13px;
+    border-radius: 50%;
+    background: #FC4B8D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.musicPlayerM {
+    display: none;
+}
+
+
+#playList {
+    display: none;
+}
+
+#close {
+    display: none;
+}
+
+@media (max-width:786px) {
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav .logo {
+        margin-left: 0px;
+    }
+
+    .main {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    #playList {
+        position: absolute;
+        top: 15px;
+        left: 0px;
+        font-size: 1.8rem;
+        padding: 10px;
+        color: #A9A9AA;
+        display: block;
+    }
+
+    #close {
+        position: absolute;
+        top: 15px;
+        right: 0px;
+        padding: 20px;
+        color: #A9A9AA;
+        font-size: 1.5rem;
+        display: block;
+    }
+
+    .songsLibrary {
+        position: absolute;
+        left: -150%;
+        width: 100vw;
+        z-index: 2;
+        transition: left 0.4s ease;
+    }
+
+    .musicPlayer {
+        width: 100%;
+    }
+
+    #titleImg {
+        width: 85%;
+    }
+
+    .progress-container {
+        width: 85vw;
+    }
+}
